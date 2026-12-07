@@ -1,4 +1,27 @@
-# Machine Learning Driven Business Success Recipe
+# <p align="center">Machine Learning Driven Business Success Recipe</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Machine_Learning-00897B?style=flat-square">
+  <img src="https://img.shields.io/badge/Data_Engineering-00796B?style=flat-square">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
+  <img src="https://img.shields.io/badge/SQL-1685B5?style=flat-square">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white">
+  <img src="https://img.shields.io/badge/BeautifulSoup-7952B3?style=flat-square">
+  <img src="https://img.shields.io/badge/REST_API-009688?style=flat-square">
+  <img src="https://img.shields.io/badge/Web_Scraping-E25A1C?style=flat-square">
+  <img src="https://img.shields.io/badge/Random_Forest-228B22?style=flat-square">
+  <img src="https://img.shields.io/badge/K--Means-673AB7?style=flat-square">
+  <img src="https://img.shields.io/badge/Feature_Engineering-168579?style=flat-square">
+  <img src="https://img.shields.io/badge/Data_Analytics-006699?style=flat-square">
+  <img src="https://img.shields.io/badge/Data_Visualization-189FDD?style=flat-square">
+  <img src="https://img.shields.io/badge/ETL_Pipeline-486581?style=flat-square">
+  <img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white">
+  <img src="https://img.shields.io/badge/Decision_Analytics-34495E?style=flat-square">
+</p>
 
 **Author:** Rizwan Ahasan Pathan  
 **Affiliation:** M.S. in Applied Data Science, University of Southern California (USC)  
